@@ -1,2 +1,42 @@
 # Academia-QE-Accenture-2026
-Aqui eu divulgo toda minha participação e aprendizados do treinamento como QE
+# Academia QE — Accenture 2026
+
+Meu portfólio de estudos na Academia QE, um treinamento de Quality Engineering com 45 horas de aulas. Aqui guardo apenas o que eu fiz: meus cenários, meus testes e minhas anotações, com as minhas palavras.
+
+Sou estudante de Análise e Desenvolvimento de Sistemas e busco uma oportunidade de estágio na área de tecnologia. Gosto de praticar para aprender, trazendo cada assunto para o meu passo a passo.
+
+## O que venho aprendendo
+
+### Fundamentos de testes e BDD
+Aprendi os tipos e níveis de testes, os princípios de teste, a diferença entre erro, defeito e falha, e a escrever cenários em Gherkin pensando como o usuário. No projeto de compras online de roupas, construí os cenários de cadastro, login, atendimento ao cliente, carrinho de compras e efetuar compra.
+
+### Testes de API com Bruno
+Aprendi que a API é a ponte entre a tela que o usuário vê e o banco de dados do site. O QE utiliza ferramentas como o software Bruno para testar APIs e descobrir possíveis erros antes que eles cheguem ao usuário.
+
+Eu como QE preciso querer algo, e a API precisa me dar esse algo: eu comparo a resposta com o resultado esperado.
+
+Testes que já fiz:
+- **Listar Produtos** — GET esperando status 200 e a lista de produtos
+- **Lista de Marcas** — GET esperando status 200 e só as marcas
+- **Erro de Path** — GET em um caminho que não existe, esperando erro
+
+### Próximos módulos
+- IA aplicada a QE
+- Playwright
+- Tricentis Tosca
+
+## Estrutura do repositório
+
+- `01-fundamentos-e-bdd` — meus cenários em Gherkin
+- `02-testes-de-api-bruno` — meus testes de API com o Bruno
+
+## Ferramentas que estou usando
+
+- Gherkin / BDD
+- Bruno
+- GitHub
+
+## Meu objetivo
+Me tornar uma verdadeira Engenheira de Qualidade
+
+Seguir aprendendo, construir meu portfólio e conquistar uma oportunidade de estágio, ficando na área pelo meu jeito de ser e pelo meu esforço.
