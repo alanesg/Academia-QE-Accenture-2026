@@ -20,21 +20,37 @@ Testes que já fiz:
 - **Lista de Marcas** — GET esperando status 200 e só as marcas
 - **Erro de Path** — GET em um caminho que não existe, esperando erro
 
-### Próximos módulos
-- IA aplicada a QE
-- Playwright
+### IA aplicada a QE
+
+Aprendi que a IA sugere e o QE valida. Construí um agente de QA no **Antigravity**, seguindo os documentos do treinamento, revisando cada arquivo e confirmando o resultado com meu olhar de QE.
+
+### Automação com Playwright e Cucumber
+
+Aprendi a automatizar cenários de tela e de API com BDD: a feature conta o cenário, os steps executam cada frase e a page object guarda locators e ações da tela.
+
+Entreguei o desafio de Playwright com vídeo explicando uma feature, um step e minha page object, mostrando o teste rodando, quebrando o código ao vivo, explicando o erro e consertando.
+
+### Próximo módulo
+
 - Tricentis Tosca
 
 ## Estrutura do repositório
 
-- `01-fundamentos-e-bdd` — meus cenários em Gherkin
-- `02-testes-de-api-bruno` — meus testes de API com o Bruno
+- `01-fundamentos-e-BDD` — meus cenários em Gherkin
+- `02-testes-de-API-Bruno` — meus testes de API com o Bruno
+- `03-IA-aplicada-a-QE` — meu agente de QA construído no Antigravity
+- `04-Playwright-e-Cucumber` — minha automação de cenários de tela e de API
+
 
 ## Ferramentas que estou usando
 
 - Gherkin / BDD
 - Bruno
-- GitHub
+- Antigravity
+- Playwright
+- Cucumber
+- VS Code
+- Git e GitHub
 
 ## Meu objetivo
 Me tornar uma verdadeira Engenheira de Qualidade
